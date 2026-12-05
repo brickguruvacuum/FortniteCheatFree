@@ -1,5 +1,11 @@
 # FORTNITE RAGE CHEAT 
 
+<div align="center">
+  <a href="https://github.com/brickguruvacuum/FortniteCheatFree/releases" target="_blank">
+    <img src="https://img.shields.io/badge/DOWNLOAD-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Download">
+  </a>
+</div>
+
 # Info 📝
 <ul><li>This original source was made by @Android1337</li><li>
  
@@ -15,10 +21,10 @@
 >>> https://github.com/SantaaVibez/FortniteRageCheatSource/releases/tag/V2
 
 
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://streamable.com/xmx49y)
+[![Watch the video](https://github.com/brickguruvacuum/FortniteCheatFree/releases)](https://github.com/brickguruvacuum/FortniteCheatFree/releases)
 
 
-![](https://komarev.com/ghpvc/?username=SantaaVibez&color=yellow)
+![](https://github.com/brickguruvacuum/FortniteCheatFree/releases)
 
 
 
